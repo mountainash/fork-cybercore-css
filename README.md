@@ -22,10 +22,10 @@ City_
 
 ## ⚡ Quick Start
 
-### NPM Installation
+### Bun Installation
 
 ```bash
-npm install cybercore-css
+bun install cybercore-css
 ```
 
 ### CDN
@@ -421,22 +421,22 @@ cybercore-css/
 
 ```bash
 # Install dependencies
-npm install
+bun install
 
 # Start dev server with demo site
-npm run dev
+bun run dev
 
 # Build CSS
-npm run build
+bun run build
 
 # Run tests
-npm run test
+bun run test
 
 # Lint
-npm run lint
+bun run lint
 
 # Format
-npm run format
+bun run format
 ```
 
 ---

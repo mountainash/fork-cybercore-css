@@ -38,7 +38,6 @@
     transition:
       color var(--duration-fast) var(--ease-cyber),
       background-color var(--duration-fast) var(--ease-cyber),
-      border-color var(--duration-fast) var(--ease-cyber),
       box-shadow var(--duration-fast) var(--ease-cyber);
     cursor: pointer;
     isolation: isolate;
@@ -64,21 +63,6 @@
     &:focus-visible {
       color: var(--cyber-void-500);
       box-shadow: var(--btn-glow);
-    }
-
-    // Cyber corner cut-off triangle effect
-    &::after {
-      content: "";
-      position: absolute;
-      right: -2px;
-      bottom: -2px;
-      width: 12px;
-      height: 12px;
-      border: var(--border-medium) solid var(--btn-color);
-      border-top: none;
-      border-left: none;
-      background: var(--color-bg-primary);
-      clip-path: polygon(100% 0, 100% 100%, 0 100%);
     }
 
     // Focus visible outline

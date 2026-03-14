@@ -12,29 +12,29 @@ the framework itself—React is only used for the demo site.
 
 ```bash
 # Development
-npm run dev              # Watch CSS + demo site concurrently
-npm run dev:css          # Watch SCSS compilation only
-npm run dev:demo         # Start Vite dev server for demo
+bun run dev              # Watch CSS + demo site concurrently
+bun run dev:css          # Watch SCSS compilation only
+bun run dev:demo         # Start Vite dev server for demo
 
 # Build
-npm run build            # Build everything (CSS + demo)
-npm run build:css        # Build expanded + minified CSS
+bun run build            # Build everything (CSS + demo)
+bun run build:css        # Build expanded + minified CSS
 
 # Linting
-npm run lint             # Run all linters
-npm run lint:css         # Stylelint for SCSS
-npm run lint:js          # ESLint for demo TypeScript
-npm run lint:fix         # Auto-fix lint issues
-npm run format           # Prettier format all files
+bun run lint             # Run all linters
+bun run lint:css         # Stylelint for SCSS
+bun run lint:js          # ESLint for demo TypeScript
+bun run lint:fix         # Auto-fix lint issues
+bun run format           # Prettier format all files
 
 # Testing
-npm run test             # Run Vitest unit tests
-npm run test:watch       # Watch mode
-npm run test:visual      # Playwright visual regression tests
-npm run test:visual:update  # Update visual snapshots
+bun run test             # Run Vitest unit tests
+bun run test:watch       # Watch mode
+bun run test:visual      # Playwright visual regression tests
+bun run test:visual:update  # Update visual snapshots
 
 # Type checking
-npm run typecheck        # TypeScript check for demo
+bun run typecheck        # TypeScript check for demo
 ```
 
 ## Architecture
@@ -43,7 +43,7 @@ npm run typecheck        # TypeScript check for demo
 
 Uses CSS `@layer` for cascade control with this priority order:
 
-```
+```css
 @layer reset, base, theme, components, utilities;
 ```
 
@@ -113,8 +113,8 @@ Cyberpunk-themed SVG icon system. 150+ icon specs across 10 categories.
 **Commands:**
 
 ```bash
-npm run test:icons       # Run icon tests
-npm run validate:icons   # Validate all icons in registry
+bun run test:icons       # Run icon tests
+bun run validate:icons   # Validate all icons in registry
 ```
 
 **Icon Variants:**
@@ -127,7 +127,7 @@ npm run validate:icons   # Validate all icons in registry
 ## Browser Visual Debugging
 
 Use Chrome browser automation to debug and validate visual styling in real-time.
-Start the dev server (`npm run dev`) first, then use browser tools to inspect.
+Start the dev server (`bun run dev`) first, then use browser tools to inspect.
 
 **When to use browser debugging:**
 
@@ -141,7 +141,7 @@ Start the dev server (`npm run dev`) first, then use browser tools to inspect.
 
 **Common debugging tasks:**
 
-```
+```text
 # Check if a component uses correct color values
 → Navigate to demo, inspect element, read computed background-color
 
@@ -186,10 +186,10 @@ Releases are automated via GitHub Actions. To create a new release:
 
 ```bash
 # 1. Bump version (patch/minor/major)
-npm version patch --no-git-tag-version
+bun version patch --no-git-tag-version
 
 # 2. Build the project
-npm run build
+bun run build
 
 # 3. Commit the release
 git add -A
@@ -201,8 +201,7 @@ git tag vX.X.X
 git push origin vX.X.X
 ```
 
-GitHub Actions will automatically publish to npm and GitHub Packages when a new
-tag is pushed.
+GitHub Actions will automatically publish to bun and GitHub Packages when a new tag is pushed.
 
 ## Key Constraints
 
@@ -269,8 +268,8 @@ Use this agent when creating cyberpunk-themed SVG icons for the icon system.
 **After Adding Icons:**
 
 1. Add export to `src/icons/individual.ts`
-2. Run `npm run validate:icons` to check
-3. Run `npm run test:icons` to verify
+2. Run `bun run validate:icons` to check
+3. Run `bun run test:icons` to verify
 
 **Color Palette for Reference:**
 

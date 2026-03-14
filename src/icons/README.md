@@ -18,7 +18,7 @@ tree-shakeable, and fully typed.
 Icons are included with CYBERCORE CSS:
 
 ```bash
-npm install cybercore-css
+bun install cybercore-css
 ```
 
 ## Quick Start
@@ -344,7 +344,7 @@ When creating new icons, follow these rules:
 Run the validation script to check all icons:
 
 ```bash
-npm run validate:icons
+bun run validate:icons
 ```
 
 This checks:

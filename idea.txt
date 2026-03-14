@@ -513,7 +513,7 @@ cybercore/
 │   ├── jetbrains-mono/
 │   └── orbitron/
 │
-└── package.json             # npm package configuration
+└── package.json             # package configuration
 ```
 
 ---
@@ -525,9 +525,9 @@ cybercore/
 <link rel="stylesheet" href="https://cdn.example.com/cybercore/1.0/cybercore.min.css">
 ```
 
-### Option 2: npm Install
+### Option 2: Bun Install
 ```bash
-npm install cybercore-css
+bun install cybercore-css
 ```
 
 Then import:

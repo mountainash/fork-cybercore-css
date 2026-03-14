@@ -12,8 +12,7 @@ inclusive environment for everyone.
 
 ### Prerequisites
 
-- Node.js 20+
-- npm 9+
+- bun 1.3.9+
 
 ### Development Setup
 
@@ -25,11 +24,11 @@ inclusive environment for everyone.
    ```
 3. Install dependencies:
    ```bash
-   npm install
+   bun install
    ```
 4. Start development:
    ```bash
-   npm run dev
+   bun run dev
    ```
 
 ## Development Workflow
@@ -48,24 +47,24 @@ Use descriptive branch names:
 
 ```bash
 # Development
-npm run dev              # Watch CSS + demo site
-npm run dev:css          # Watch SCSS only
-npm run dev:demo         # Start demo dev server
+bun run dev              # Watch CSS + demo site
+bun run dev:css          # Watch SCSS only
+bun run dev:demo         # Start demo dev server
 
 # Testing
-npm run test             # Run unit tests
-npm run test:watch       # Watch mode
-npm run test:visual      # Visual regression tests
-npm run test:icons       # Icon validation
+bun run test             # Run unit tests
+bun run test:watch       # Watch mode
+bun run test:visual      # Visual regression tests
+bun run test:icons       # Icon validation
 
 # Linting
-npm run lint             # Run all linters
-npm run lint:fix         # Auto-fix issues
-npm run format           # Format with Prettier
+bun run lint             # Run all linters
+bun run lint:fix         # Auto-fix issues
+bun run format           # Format with Prettier
 
 # Building
-npm run build            # Build everything
-npm run build:css        # Build CSS only
+bun run build            # Build everything
+bun run build:css        # Build CSS only
 ```
 
 ## Contributing Guidelines
@@ -114,7 +113,7 @@ npm run build:css        # Build CSS only
 2. Use `stroke="currentColor"` for theming
 3. Include all variants: outline, solid, duotone, glitch
 4. Add to registry and individual exports
-5. Run `npm run validate:icons` to verify
+5. Run `bun run validate:icons` to verify
 
 See `src/icons/README.md` for detailed guidelines.
 
@@ -132,9 +131,9 @@ See `src/icons/README.md` for detailed guidelines.
 2. **Make Changes**: Follow the guidelines above
 3. **Test Your Changes**:
    ```bash
-   npm run lint
-   npm run test
-   npm run build
+   bun run lint
+   bun run test
+   bun run build
    ```
 4. **Commit Using Conventional Commits**:
    ```
@@ -148,9 +147,9 @@ See `src/icons/README.md` for detailed guidelines.
 ### PR Checklist
 
 - [ ] Code follows project style guidelines
-- [ ] All linting passes (`npm run lint`)
-- [ ] All tests pass (`npm run test`)
-- [ ] Build succeeds (`npm run build`)
+- [ ] All linting passes (`bun run lint`)
+- [ ] All tests pass (`bun run test`)
+- [ ] Build succeeds (`bun run build`)
 - [ ] Documentation updated if needed
 - [ ] Commit messages follow conventional commits
 

@@ -126,12 +126,12 @@ function Docs() {
               </h2>
 
               <h3 className="cyber-h4" style={{ marginBottom: 'var(--space-md)' }}>
-                NPM
+                Bun
               </h3>
               <CodeBlock
-                title="Install via NPM"
+                title="Install via Bun"
                 language="bash"
-                code={`npm install cybercore-css`}
+                code={`bun install cybercore-css`}
               />
 
               <h3
@@ -174,7 +174,7 @@ function Docs() {
                 HTML Only (No Build Tools)
               </h3>
               <p style={{ marginBottom: 'var(--space-md)', color: 'var(--color-text-secondary)' }}>
-                For simple websites without npm or bundlers:
+                For simple websites without bun or bundlers:
               </p>
               <CodeBlock
                 title="Simple HTML Setup"
