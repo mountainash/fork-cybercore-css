@@ -5,7 +5,7 @@ Pure CSS cyberpunk framework. No JavaScript. AI-optimized.
 ## Install
 
 ```bash
-npm install cybercore-css
+bun install cybercore-css
 ```
 
 ```html

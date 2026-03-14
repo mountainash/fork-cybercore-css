@@ -966,7 +966,7 @@ function Components() {
                     <span className="cyber-terminal__dot cyber-terminal__dot--green" />
                   </div>
                   <div className="cyber-terminal__body">
-                    <span className="cyber-terminal__prompt">$</span> npm install cybercore-css
+                    <span className="cyber-terminal__prompt">$</span> bun install cybercore-css
                     <br />
                     <span style={{ color: 'var(--color-text-muted)' }}>
                       Installing dependencies...
@@ -992,7 +992,7 @@ function Components() {
     <span class="cyber-terminal__dot cyber-terminal__dot--green"></span>
   </div>
   <div class="cyber-terminal__body">
-    <span class="cyber-terminal__prompt">$</span> npm install cybercore-css
+    <span class="cyber-terminal__prompt">$</span> bun install cybercore-css
     <br>
     <span class="cyber-terminal__cursor"></span>
   </div>
