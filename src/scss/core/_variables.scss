@@ -66,21 +66,25 @@
     // --------------------------------------------------------
 
     --glow-cyan:
+      0 0 7px var(--color-bg-primary),
       0 0 20px var(--cyber-cyan-500),
-      0 0 40px color-mix(in srgb, var(--cyber-cyan-500) 50%, transparent),
-      0 0 80px color-mix(in srgb, var(--cyber-cyan-500) 25%, transparent);
+      0 0 40px color-mix(in srgb, var(--cyber-cyan-500) 5%, transparent);
     --glow-magenta:
+      0 0 7px var(--color-bg-primary),
       0 0 20px var(--cyber-magenta-500),
-      0 0 40px color-mix(in srgb, var(--cyber-magenta-500) 50%, transparent);
+      0 0 40px color-mix(in srgb, var(--cyber-magenta-500) 15%, transparent);
     --glow-yellow:
+      0 0 7px var(--color-bg-primary),
       0 0 20px var(--cyber-yellow-500),
-      0 0 40px color-mix(in srgb, var(--cyber-yellow-500) 50%, transparent);
+      0 0 40px color-mix(in srgb, var(--cyber-yellow-500) 5%, transparent);
     --glow-green:
+      0 0 7px var(--color-bg-primary),
       0 0 20px var(--cyber-green-500),
-      0 0 40px color-mix(in srgb, var(--cyber-green-500) 50%, transparent);
+      0 0 40px color-mix(in srgb, var(--cyber-green-500) 5%, transparent);
     --glow-text-cyan:
+      0 0 2px var(--color-bg-primary),
       0 0 10px var(--cyber-cyan-500),
-      0 0 20px color-mix(in srgb, var(--cyber-cyan-500) 60%, transparent);
+      0 0 20px color-mix(in srgb, var(--cyber-cyan-500) 6%, transparent);
 
     // --------------------------------------------------------
     // Typography
@@ -127,7 +131,7 @@
     --radius-md: 4px;
     --radius-lg: 8px;
     --radius-full: 9999px;
-    --radius-cyber: 0 12px 0 12px;
+    --radius-cyber: 2px;
     --border-thin: 1px;
     --border-medium: 2px;
     --border-thick: 3px;
